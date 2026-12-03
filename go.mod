@@ -5,6 +5,7 @@ go 1.25.0
 require (
 	fyne.io/fyne/v2 v2.6.0
 	github.com/microsoft/go-mssqldb v1.12.0
+	github.com/sijms/go-ora/v2 v2.9.0
 )
 
 require (
